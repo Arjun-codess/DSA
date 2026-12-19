@@ -8,6 +8,7 @@
 | [0496-next-greater-element-i](https://github.com/Arjun-codess/DSA/tree/master/0496-next-greater-element-i) |
 | [0724-find-pivot-index](https://github.com/Arjun-codess/DSA/tree/master/0724-find-pivot-index) |
 | [0912-sort-an-array](https://github.com/Arjun-codess/DSA/tree/master/0912-sort-an-array) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Arjun-codess/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -52,4 +53,12 @@
 |  |
 | ------- |
 | [0724-find-pivot-index](https://github.com/Arjun-codess/DSA/tree/master/0724-find-pivot-index) |
+## Two Pointers
+|  |
+| ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Arjun-codess/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+## String
+|  |
+| ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Arjun-codess/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 <!---LeetCode Topics End-->
